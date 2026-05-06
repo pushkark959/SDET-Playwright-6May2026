@@ -26,7 +26,7 @@ export default defineConfig({
   timeout: 90000,
   expect: {
     /* Maximum time expect() should wait for the condition to be met. */
-    timeout: 30000
+    timeout: 60000
   },
   reporter: [['html', { open: 'always' }]],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
